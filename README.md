@@ -1,6 +1,6 @@
 # FitTrack
 
-A health and wellness app for tracking water, workouts and weight, built with Flutter and Firebase for a university mobile development course.
+A health and wellness app for tracking water, workouts and weight. I built it with a teammate using Flutter and Firebase, as a third-year project for our mobile application development course.
 
 ## Features
 - Email sign-up, login and password reset
