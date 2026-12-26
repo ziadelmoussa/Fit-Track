@@ -18,7 +18,7 @@ Flutter, Dart, Firebase Authentication, Cloud Firestore, fl_chart
 The Firebase keys are not included, so you need your own free Firebase project.
 
 1. Install Git, the Flutter SDK (Dart 3.12 or newer), Google Chrome, the Firebase CLI and the FlutterFire CLI.
-2. `git clone https://github.com/ziadelmoussa/fittrack.git`, then `cd fittrack`.
+2. `git clone https://github.com/ziadelmoussa/Fit-Track.git`, then `cd Fit-Track`.
 3. In the Firebase console, create a project, enable Email/Password sign-in and create a Firestore database.
 4. Run `firebase login`, then `flutterfire configure` to generate your own `lib/firebase_options.dart`.
 5. Publish the rules in `firestore.rules`.
